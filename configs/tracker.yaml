@@ -1,0 +1,11 @@
+tracker:
+  ros__parameters:
+    dt: 0.1
+    process_q: 1.0
+    meas_r: 0.5
+    gate_sq_mahal: 9.0
+    p_birth: 0.1
+    p_survive: 0.98
+    m_confirm: 3
+    n_window: 5
+    max_miss: 10
